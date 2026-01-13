@@ -1,0 +1,43 @@
+body {
+	font-family: sans-serif;
+}
+
+.form {
+	width: 400px;
+}
+
+fieldset {
+	border-radius: 5px;
+}
+
+h2 {
+	font-weight: bold;
+}
+
+.m {
+	display: block;
+	margin-top: 2px;
+	margin-bottom: 5px;
+	width: 300px;
+	border-radius: 4px;
+	padding: 7px;
+}
+
+textarea {
+	resize: vertical;
+	max-height: 200px;
+	display: block;
+}
+
+.checkbox {
+	display: flexbox;
+	cursor: pointer;
+}
+.button {
+	display: block;
+	cursor: pointer;
+	border: none;
+	border-radius: 5px;
+	margin-top: 5px;
+	width: 100px;
+}
